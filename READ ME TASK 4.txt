@@ -1,0 +1,47 @@
+📌 1. Project Title
+Task 4 – SQL Data Analysis on Financial Dataset
+________________________________________
+📊 2. Objective
+To analyze a financial dataset using SQL queries and extract insights such as sales, profit, product performance, and country-wise trends.
+________________________________________
+🛠 3. Tools Used
+•	SQLite 
+•	SQL Queries 
+•	Power BI (optional) 
+•	CSV Dataset (Financials) 
+________________________________________
+📁 4. Dataset Description
+Dataset contains 16 columns (c1 to c16).
+Important columns:
+•	c1 → Segment 
+•	c2 → Country 
+•	c3 → Product 
+•	c10 → Sales 
+•	c12 → Profit 
+________________________________________
+📊 5. SQL Operations Performed
+•	SELECT queries 
+•	GROUP BY aggregation 
+•	SUM and AVG calculations 
+•	ORDER BY sorting 
+•	VIEW creation (Sales_View) 
+________________________________________
+📌 6. Key Insights
+•	Country-wise sales comparison shows top-performing regions 
+•	Product-wise analysis identifies best-selling products 
+•	Segment-wise profit shows business performance differences 
+________________________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+

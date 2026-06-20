@@ -1,0 +1,26 @@
+🎯  VIVA QUESTIONS & ANSWERS
+
+Q1. What is SQL?
+SQL is a language used to manage and analyze relational databases
+
+Q2. What is GROUP BY?
+It groups rows with same values for aggregation
+
+Q3. What is a VIEW?
+A virtual table created from a query
+
+Q4. Why use SUM()?
+To calculate total values like sales or profit
+
+Q5. What is c10?
+It represents Sales column.
+
+Q6. What is c12?
+It represents Profit column
+
+Q7. Why use ORDER BY?
+To sort data in ascending or descending order
+
+Q8. What is Power BI used for?
+For creating interactive dashboards and visualization
+

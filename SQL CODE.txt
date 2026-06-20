@@ -1,0 +1,36 @@
+PRAGMA table_info(Financials);
+
+SELECT * FROM Financials;
+
+SELECT *
+FROM Financials
+ORDER BY c10 DESC;
+
+SELECT c2 AS Country,
+       SUM(c10) AS TotalSales
+FROM Financials
+GROUP BY c2;
+
+SELECT c1 AS Segment,
+       AVG(c12) AS AvgProfit
+FROM Financials
+GROUP BY c1;
+
+SELECT c3 AS Product,
+       SUM(c10) AS TotalSales
+FROM Financials
+GROUP BY c3
+ORDER BY TotalSales DESC
+LIMIT 5;
+
+-- FIX ADDED HERE
+DROP VIEW IF EXISTS Sales_View;
+
+CREATE VIEW Sales_View AS
+SELECT c2 AS Country,
+       c3 AS Product,
+       c10 AS Sales,
+       c12 AS Profit
+FROM Financials;
+
+SELECT * FROM Sales_View;
